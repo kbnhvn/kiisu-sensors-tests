@@ -1,0 +1,16 @@
+App(
+    appid="kiisu_compass",
+    name="Kiisu Compass",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="kiisu_compass_main",
+    requires=[
+        "gui",
+        "furi_hal_i2c",
+    ],
+    stack_size=2 * 1024,
+    order=90,
+    fap_category="Tools",
+    fap_author="Kiisu",
+    fap_version="1.0",
+    fap_description="Compass LSM303AGR",
+)
